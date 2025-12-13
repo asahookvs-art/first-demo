@@ -1,3 +1,8 @@
 # first-demo
 This is my first Git Repository
-<\br>
+greetings from owner
+<br>
+author-asahoo
+(ethusiastic founder)
+<br>
+<h1>Trial run commit</h1>
